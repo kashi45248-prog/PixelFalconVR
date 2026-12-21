@@ -30,6 +30,16 @@ const GAMES = [
     image: "images/spirit-sweep-icon.png",
     keywords: "vr ghost hunting game, vr horror game, ghost cleaning vr, meta quest horror, games like phasmophobia, ghostbusters vr, exorcist legion vr, best vr horror games quest"
   },
+  {
+    slug: "skyweave",                       // = skyweave.html
+    title: "Skyweave: Air Traffic Control",
+    genre: "VR air traffic control game",
+    tagline: "Run the tower on a living miniature island, with nothing but your hands.",
+    status: "live",
+    storeUrl: "https://www.meta.com/experiences/app/1350193654854371/",
+    image: "images/skyweave.png",
+    keywords: "vr air traffic control game, air traffic control vr, vr strategy game, meta quest strategy, draw flight paths vr"
+  },
   // --- ADD NEW GAMES HERE (copy the block above) ---
 ];
 
